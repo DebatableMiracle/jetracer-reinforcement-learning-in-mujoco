@@ -1,0 +1,30 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# MuJoCo Upstream Model (Cloned inside repo by user)
+jetracer_mujoco/
+
+# RL Checkpoints & Large Model Weights (>100MB GitHub limit)
+checkpoints/
+checkpoints_vision_sac/
+*.zip
+
+# Evaluation GIFs (exclude heavy training rollout runs)
+eval_gifs/eval_step_*.gif
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+MUJOCO_LOG.TXT
